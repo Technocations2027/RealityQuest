@@ -1,0 +1,93 @@
+[
+  {
+    "id": "q1",
+    "speech": "Find something red and round.",
+    "confirmation": "Nice, moving on.",
+    "targets": ["apple", "sports ball", "frisbee"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q2",
+    "speech": "Find a chair.",
+    "confirmation": "Good eye.",
+    "targets": ["chair"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q3",
+    "speech": "Find something you can read.",
+    "confirmation": "Reader spotted.",
+    "targets": ["book"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q4",
+    "speech": "Find a laptop.",
+    "confirmation": "Tech spotted.",
+    "targets": ["laptop"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q5",
+    "speech": "Find a person.",
+    "confirmation": "Human detected.",
+    "targets": ["person"],
+    "timeLimit": 45
+  },
+  {
+    "id": "q6",
+    "speech": "Find a car.",
+    "confirmation": "Vroom. Next.",
+    "targets": ["car"],
+    "timeLimit": 90
+  },
+  {
+    "id": "q7",
+    "speech": "Find a cup or mug or bottle.",
+    "confirmation": "Drink spotted.",
+    "targets": ["cup", "bottle"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q8",
+    "speech": "Find a couch or sofa.",
+    "confirmation": "Comfort found.",
+    "targets": ["couch"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q9",
+    "speech": "Find a cell phone.",
+    "confirmation": "Device located.",
+    "targets": ["cell phone"],
+    "timeLimit": 45
+  },
+  {
+    "id": "q10",
+    "speech": "Find a TV or monitor.",
+    "confirmation": "Screen time.",
+    "targets": ["tv", "monitor"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q11",
+    "speech": "Find a dining table.",
+    "confirmation": "Table for one.",
+    "targets": ["dining table"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q12",
+    "speech": "Find a keyboard.",
+    "confirmation": "Clicky clicky.",
+    "targets": ["keyboard"],
+    "timeLimit": 60
+  },
+  {
+    "id": "q13",
+    "speech": "Find a bench.",
+    "confirmation": "Have a seat. Just kidding, keep moving.",
+    "targets": ["bench"],
+    "timeLimit": 90
+  }
+]

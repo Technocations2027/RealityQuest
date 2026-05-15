@@ -6,43 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXContainerItemProxy section */
-		FAB9B8EC2FB02C9E00C3CCB7 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = FAB9B8D62FB02C9900C3CCB7 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = FAB9B8DD2FB02C9A00C3CCB7;
-			remoteInfo = RealityQuest;
-		};
-		FAB9B8F62FB02C9E00C3CCB7 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = FAB9B8D62FB02C9900C3CCB7 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = FAB9B8DD2FB02C9A00C3CCB7;
-			remoteInfo = RealityQuest;
-		};
-/* End PBXContainerItemProxy section */
+/* Begin PBXBuildFile section */
+		FA2784AF2FB4DE7400FA0FC9 /* MWDATCamera in Frameworks */ = {isa = PBXBuildFile; productRef = FA2784AE2FB4DE7400FA0FC9 /* MWDATCamera */; };
+		FA2784B12FB4DE7400FA0FC9 /* MWDATCore in Frameworks */ = {isa = PBXBuildFile; productRef = FA2784B02FB4DE7400FA0FC9 /* MWDATCore */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		FAB9B8DE2FB02C9A00C3CCB7 /* RealityQuest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RealityQuest.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		FAB9B8EB2FB02C9E00C3CCB7 /* RealityQuestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RealityQuestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		FAB9B8F52FB02C9E00C3CCB7 /* RealityQuestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RealityQuestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FAB9B91D2FB0302C00C3CCB7 /* Exceptions for "RealityQuest" folder in "RealityQuest" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FAB9B8DD2FB02C9A00C3CCB7 /* RealityQuest */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FAB9B8E02FB02C9A00C3CCB7 /* RealityQuest */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FAB9B91D2FB0302C00C3CCB7 /* Exceptions for "RealityQuest" folder in "RealityQuest" target */,
+			);
 			path = RealityQuest;
-			sourceTree = "<group>";
-		};
-		FAB9B8EE2FB02C9E00C3CCB7 /* RealityQuestTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RealityQuestTests;
-			sourceTree = "<group>";
-		};
-		FAB9B8F82FB02C9E00C3CCB7 /* RealityQuestUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RealityQuestUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -52,20 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FAB9B8E82FB02C9E00C3CCB7 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FAB9B8F22FB02C9E00C3CCB7 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				FA2784AF2FB4DE7400FA0FC9 /* MWDATCamera in Frameworks */,
+				FA2784B12FB4DE7400FA0FC9 /* MWDATCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,8 +53,7 @@
 			isa = PBXGroup;
 			children = (
 				FAB9B8E02FB02C9A00C3CCB7 /* RealityQuest */,
-				FAB9B8EE2FB02C9E00C3CCB7 /* RealityQuestTests */,
-				FAB9B8F82FB02C9E00C3CCB7 /* RealityQuestUITests */,
+				FAD17B552FB14C39001791B8 /* Frameworks */,
 				FAB9B8DF2FB02C9A00C3CCB7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -86,10 +62,15 @@
 			isa = PBXGroup;
 			children = (
 				FAB9B8DE2FB02C9A00C3CCB7 /* RealityQuest.app */,
-				FAB9B8EB2FB02C9E00C3CCB7 /* RealityQuestTests.xctest */,
-				FAB9B8F52FB02C9E00C3CCB7 /* RealityQuestUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FAD17B552FB14C39001791B8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,56 +93,12 @@
 			);
 			name = RealityQuest;
 			packageProductDependencies = (
+				FA2784AE2FB4DE7400FA0FC9 /* MWDATCamera */,
+				FA2784B02FB4DE7400FA0FC9 /* MWDATCore */,
 			);
 			productName = RealityQuest;
 			productReference = FAB9B8DE2FB02C9A00C3CCB7 /* RealityQuest.app */;
 			productType = "com.apple.product-type.application";
-		};
-		FAB9B8EA2FB02C9E00C3CCB7 /* RealityQuestTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = FAB9B9022FB02C9E00C3CCB7 /* Build configuration list for PBXNativeTarget "RealityQuestTests" */;
-			buildPhases = (
-				FAB9B8E72FB02C9E00C3CCB7 /* Sources */,
-				FAB9B8E82FB02C9E00C3CCB7 /* Frameworks */,
-				FAB9B8E92FB02C9E00C3CCB7 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				FAB9B8ED2FB02C9E00C3CCB7 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				FAB9B8EE2FB02C9E00C3CCB7 /* RealityQuestTests */,
-			);
-			name = RealityQuestTests;
-			packageProductDependencies = (
-			);
-			productName = RealityQuestTests;
-			productReference = FAB9B8EB2FB02C9E00C3CCB7 /* RealityQuestTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		FAB9B8F42FB02C9E00C3CCB7 /* RealityQuestUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = FAB9B9052FB02C9E00C3CCB7 /* Build configuration list for PBXNativeTarget "RealityQuestUITests" */;
-			buildPhases = (
-				FAB9B8F12FB02C9E00C3CCB7 /* Sources */,
-				FAB9B8F22FB02C9E00C3CCB7 /* Frameworks */,
-				FAB9B8F32FB02C9E00C3CCB7 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				FAB9B8F72FB02C9E00C3CCB7 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				FAB9B8F82FB02C9E00C3CCB7 /* RealityQuestUITests */,
-			);
-			name = RealityQuestUITests;
-			packageProductDependencies = (
-			);
-			productName = RealityQuestUITests;
-			productReference = FAB9B8F52FB02C9E00C3CCB7 /* RealityQuestUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -176,14 +113,6 @@
 					FAB9B8DD2FB02C9A00C3CCB7 = {
 						CreatedOnToolsVersion = 26.3;
 					};
-					FAB9B8EA2FB02C9E00C3CCB7 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = FAB9B8DD2FB02C9A00C3CCB7;
-					};
-					FAB9B8F42FB02C9E00C3CCB7 = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = FAB9B8DD2FB02C9A00C3CCB7;
-					};
 				};
 			};
 			buildConfigurationList = FAB9B8D92FB02C9900C3CCB7 /* Build configuration list for PBXProject "RealityQuest" */;
@@ -195,34 +124,21 @@
 			);
 			mainGroup = FAB9B8D52FB02C9900C3CCB7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FA2784AD2FB4DE7400FA0FC9 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FAB9B8DF2FB02C9A00C3CCB7 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				FAB9B8DD2FB02C9A00C3CCB7 /* RealityQuest */,
-				FAB9B8EA2FB02C9E00C3CCB7 /* RealityQuestTests */,
-				FAB9B8F42FB02C9E00C3CCB7 /* RealityQuestUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		FAB9B8DC2FB02C9A00C3CCB7 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FAB9B8E92FB02C9E00C3CCB7 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FAB9B8F32FB02C9E00C3CCB7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -239,34 +155,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FAB9B8E72FB02C9E00C3CCB7 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FAB9B8F12FB02C9E00C3CCB7 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		FAB9B8ED2FB02C9E00C3CCB7 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = FAB9B8DD2FB02C9A00C3CCB7 /* RealityQuest */;
-			targetProxy = FAB9B8EC2FB02C9E00C3CCB7 /* PBXContainerItemProxy */;
-		};
-		FAB9B8F72FB02C9E00C3CCB7 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = FAB9B8DD2FB02C9A00C3CCB7 /* RealityQuest */;
-			targetProxy = FAB9B8F62FB02C9E00C3CCB7 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		FAB9B8FD2FB02C9E00C3CCB7 /* Debug */ = {
@@ -400,6 +289,7 @@
 				DEVELOPMENT_TEAM = ZLQQKJHF38;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RealityQuest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +322,7 @@
 				DEVELOPMENT_TEAM = ZLQQKJHF38;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RealityQuest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -451,90 +342,6 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		FAB9B9032FB02C9E00C3CCB7 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = ZLQQKJHF38;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.alex.RealityQuestTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealityQuest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealityQuest";
-			};
-			name = Debug;
-		};
-		FAB9B9042FB02C9E00C3CCB7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = ZLQQKJHF38;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.alex.RealityQuestTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RealityQuest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RealityQuest";
-			};
-			name = Release;
-		};
-		FAB9B9062FB02C9E00C3CCB7 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = ZLQQKJHF38;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.alex.RealityQuestUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = RealityQuest;
-			};
-			name = Debug;
-		};
-		FAB9B9072FB02C9E00C3CCB7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = ZLQQKJHF38;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = io.alex.RealityQuestUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = RealityQuest;
 			};
 			name = Release;
 		};
@@ -559,25 +366,31 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FAB9B9022FB02C9E00C3CCB7 /* Build configuration list for PBXNativeTarget "RealityQuestTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				FAB9B9032FB02C9E00C3CCB7 /* Debug */,
-				FAB9B9042FB02C9E00C3CCB7 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		FAB9B9052FB02C9E00C3CCB7 /* Build configuration list for PBXNativeTarget "RealityQuestUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				FAB9B9062FB02C9E00C3CCB7 /* Debug */,
-				FAB9B9072FB02C9E00C3CCB7 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FA2784AD2FB4DE7400FA0FC9 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/meta-wearables-dat-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FA2784AE2FB4DE7400FA0FC9 /* MWDATCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA2784AD2FB4DE7400FA0FC9 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCamera;
+		};
+		FA2784B02FB4DE7400FA0FC9 /* MWDATCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA2784AD2FB4DE7400FA0FC9 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FAB9B8D62FB02C9900C3CCB7 /* Project object */;
 }

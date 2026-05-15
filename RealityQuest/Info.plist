@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>io.alex.RealityQuest</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>realityquest</string>
+            </array>
+        </dict>
+    </array>
+    <key>MWDAT</key>
+    <dict>
+        <key>AppLinkURLScheme</key>
+        <string>realityquest://</string>
+        <key>MetaAppID</key>
+        <string>1988598755078492</string>
+        <key>ClientToken</key>
+        <string>AR|1988598755078492|4ec33d814492cc858f8e9c3e0a2a90c8</string>
+        <key>TeamID</key>
+        <string>l9svqh49qt</string>
+    </dict>
+    <key>UISupportedExternalAccessoryProtocols</key>
+    <array>
+        <string>com.meta.ar.wearable</string>
+    </array>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>bluetooth-peripheral</string>
+        <string>external-accessory</string>
+    </array>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Needed to connect to Meta Wearables glasses.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>Needed to connect to Meta Wearables glasses.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Used to stream video from Ray-Ban Meta glasses for AR scavenger hunts.</string>
+</dict>
+</plist>
